@@ -57,7 +57,7 @@ while (node !== null) {
   const neighbors = graph[node];
   Object.keys(neighbors).forEach(n => {
     const newCost = cost + neighbors[n];
-    // Se tiver menor custo chegar a esse vizinho passando por este nodo
+    // Se tiver menor custo e chegar a esse vizinho passando por este nodo
     if (costs[n] > newCost) {
       // ... atualize os custos para este nodo
       costs[n] = newCost;
