@@ -39,7 +39,7 @@ const findLowestCostNode = itCosts => {
 
   Object.keys(itCosts).forEach(node => {
     const cost = itCosts[node];
-    // Se este for o menor custo até o agora e ainda não foi processado...
+    // Se este for o menor custo até agora e ainda não foi processado...
     if (cost < lowestCost && !processed.includes(node)) {
       // ... defina-o para o nodo de menor custo.
       lowestCost = cost;
