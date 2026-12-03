@@ -74,4 +74,4 @@ while (node !== null) {
 }
 
 console.log("Cost from the start to each node:");
-console.log(costs); // { a: 5, b: 2, fim: 6 }
+console.log(costs); // Resultado: { a: 5, b: 2, fim: 6 }
